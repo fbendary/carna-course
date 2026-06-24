@@ -1,0 +1,44 @@
+/* ============================================================
+   CARNA · TYPOGRAPHY TOKENS
+   Display = Cormorant (Canela substitute). Body = Helvetica stack.
+   Editorial scale: large, airy serif display; quiet, precise sans.
+   ============================================================ */
+
+:root {
+  /* ---- Font families (semantic) ---- */
+  --type-display: var(--font-display);
+  --type-body:    var(--font-sans);
+  --type-mono:    var(--font-mono);
+
+  /* ---- Weights ---- */
+  --weight-light:   300;
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semibold:600;
+  --weight-bold:    700;
+
+  /* ---- Display scale (serif, used large) ---- */
+  --display-2xl: 700 clamp(3.5rem, 7vw, 6rem)/0.98 var(--type-display);
+  --display-xl:  600 clamp(2.75rem, 5vw, 4.25rem)/1.02 var(--type-display);
+  --display-lg:  600 clamp(2.25rem, 4vw, 3.25rem)/1.05 var(--type-display);
+  --display-md:  600 clamp(1.85rem, 3vw, 2.5rem)/1.1 var(--type-display);
+  --display-sm:  600 1.6rem/1.15 var(--type-display);
+
+  /* ---- Body scale (sans) ---- */
+  --text-xl:   400 1.3125rem/1.55 var(--type-body);
+  --text-lg:   400 1.125rem/1.6 var(--type-body);
+  --text-base: 400 1rem/1.6 var(--type-body);
+  --text-sm:   400 0.875rem/1.55 var(--type-body);
+  --text-xs:   400 0.75rem/1.5 var(--type-body);
+
+  /* ---- Eyebrow / label (sans, tracked caps) ---- */
+  --eyebrow: var(--weight-semibold) 0.75rem/1.4 var(--type-body);
+
+  /* ---- Letter-spacing ---- */
+  --tracking-display: -0.015em; /* tighten large serif */
+  --tracking-tight:   -0.01em;
+  --tracking-normal:  0em;
+  --tracking-wide:    0.04em;
+  --tracking-eyebrow: 0.18em;  /* caps eyebrows */
+  --tracking-wordmark: 0.02em;
+}

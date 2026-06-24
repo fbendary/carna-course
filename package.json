@@ -1,0 +1,5 @@
+{
+  "name": "carna-course-root",
+  "private": true,
+  "description": "Repo-root anchor so Remotion Studio's project root spans both videos/ (toolchain) and lessons/ (per-lesson source)."
+}

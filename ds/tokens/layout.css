@@ -1,0 +1,55 @@
+/* ============================================================
+   CARNA · SPACING, RADIUS, SHADOW, MOTION, LAYOUT TOKENS
+   ============================================================ */
+
+:root {
+  /* ---- Spacing scale (4px base, generous editorial rhythm) ---- */
+  --space-0:  0;
+  --space-1:  0.25rem;  /*  4 */
+  --space-2:  0.5rem;   /*  8 */
+  --space-3:  0.75rem;  /* 12 */
+  --space-4:  1rem;     /* 16 */
+  --space-5:  1.5rem;   /* 24 */
+  --space-6:  2rem;     /* 32 */
+  --space-7:  2.5rem;   /* 40 */
+  --space-8:  3rem;     /* 48 */
+  --space-9:  4rem;     /* 64 */
+  --space-10: 5rem;     /* 80 */
+  --space-11: 6.5rem;   /* 104 */
+  --space-12: 8rem;     /* 128 */
+
+  /* ---- Radius (soft, restrained — never playful-round) ---- */
+  --radius-xs:  4px;
+  --radius-sm:  8px;
+  --radius-md:  12px;
+  --radius-lg:  18px;
+  --radius-xl:  28px;
+  --radius-pill: 999px;
+  --radius-card: var(--radius-lg);
+
+  /* ---- Shadows (low, warm-tinted — gilding not drama) ---- */
+  --shadow-xs: 0 1px 2px color-mix(in oklab, var(--aubergine-900) 8%, transparent);
+  --shadow-sm: 0 2px 8px color-mix(in oklab, var(--aubergine-900) 8%, transparent);
+  --shadow-md: 0 10px 30px -12px color-mix(in oklab, var(--aubergine-900) 22%, transparent);
+  --shadow-lg: 0 30px 60px -24px color-mix(in oklab, var(--aubergine-900) 30%, transparent);
+  --shadow-gold: 0 12px 30px -14px color-mix(in oklab, var(--gold-700) 45%, transparent);
+
+  /* ---- Borders ---- */
+  --border-width: 1px;
+  --border-width-thick: 1.5px;
+
+  /* ---- Motion (calm, no bounce — eased fades & glides) ---- */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1); /* @kind other */
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --ease-in:       cubic-bezier(0.4, 0, 1, 1); /* @kind other */
+  --dur-fast:   140ms; /* @kind other */
+  --dur-base:   220ms; /* @kind other */
+  --dur-slow:   420ms; /* @kind other */
+  --dur-slower: 700ms; /* @kind other */
+
+  /* ---- Layout ---- */
+  --container-max: 1200px;
+  --container-wide: 1360px;
+  --container-prose: 64ch;
+  --gutter: clamp(1.25rem, 4vw, 4rem); /* @kind spacing */
+}

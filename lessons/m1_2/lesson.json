@@ -1,0 +1,125 @@
+{
+  "eyebrow": "Module 01 · Why this matters",
+  "title": "Eating well costs less than you think",
+  "standfirst": "The story that healthy food is a luxury is the most expensive lie in your kitchen. In this lesson we follow the money — from the meat counter to the snack aisle — and find where it is quietly leaking away.",
+  "meta": { "duration": "9 min film", "updated": "Updated June 2026" },
+  "blocks": [
+    {
+      "type": "video",
+      "embed": "https://youtu.be/vITp7cZAywA",
+      "title": "Follow the money",
+      "length": "9:12",
+      "caption": "Carna Original · Filmed at Borough Market, London",
+      "transcript": [
+        { "t": "00:00", "s": "Walk into any supermarket and you are told a story before you have picked up a single item." },
+        { "t": "00:14", "s": "The story goes: real food — fresh, whole, nourishing food — is for people with money to spare." },
+        { "t": "00:31", "s": "Everyone else gets the bright boxes at the end of the aisle. Cheap. Fast. Engineered." },
+        { "t": "00:52", "s": "It is a convincing story. It is also, almost entirely, wrong." },
+        { "t": "01:10", "s": "Let us follow the money. We will start where most budgets bleed out: the meat counter." },
+        { "t": "01:38", "s": "Per gram of protein, a tray of mince can cost four to six times what a bag of lentils does." },
+        { "t": "02:05", "s": "Now the snack aisle. Ultra-processed food feels cheap because the portions are small and the prices are low." },
+        { "t": "02:34", "s": "But measure it by what it gives you back — by satiety, by nutrients per pound — and the maths inverts." },
+        { "t": "03:02", "s": "You are not buying food. You are renting hunger that returns in two hours." },
+        { "t": "03:40", "s": "Meanwhile a sack of oats, a bag of dried beans, a crate of seasonal vegetables: pennies per serving." },
+        { "t": "04:25", "s": "Over a month, the household that cooks from these basics routinely spends less — and eats far better." },
+        { "t": "05:10", "s": "For the rest of this lesson, keep one question in your pocket: what am I really paying for?" }
+      ]
+    },
+    {
+      "type": "lead",
+      "text": "There are three places your food budget quietly disappears. None of them is \"the fresh produce section.\" Watch the film first, then we will take each one apart together."
+    },
+    {
+      "type": "stat-row",
+      "caption": "Cost per 20g of protein · UK supermarket average, 2026",
+      "stats": [
+        { "figure": "£0.18", "label": "Dried red lentils", "tone": "success" },
+        { "figure": "£0.24", "label": "Tinned chickpeas", "tone": "success" },
+        { "figure": "£0.71", "label": "Chicken breast", "tone": "neutral" },
+        { "figure": "£1.10", "label": "Beef mince", "tone": "danger" }
+      ]
+    },
+    {
+      "type": "pullquote",
+      "text": "You are not buying food. You are renting hunger that returns in two hours.",
+      "cite": "From the film, 03:02"
+    },
+    {
+      "type": "flipcards",
+      "title": "Flip the card — what are you really paying for?",
+      "hint": "Tap a card to turn it over.",
+      "cards": [
+        { "front": "Beef mince", "frontSub": "£1.10 / 20g protein", "back": "Roughly 6× the cost of lentils for the same protein — before you have added a single vegetable.", "tone": "danger" },
+        { "front": "A multipack of crisps", "frontSub": "feels cheap", "back": "Pennies of potato and oil, sold back to you at a 900% markup, with almost no fibre to keep you full.", "tone": "gold" },
+        { "front": "A bag of dried beans", "frontSub": "looks humble", "back": "Up to 12 filling, protein-rich servings for the price of one fast-food meal.", "tone": "success" }
+      ]
+    },
+    {
+      "type": "image",
+      "slot": "img-pantry",
+      "poster": "A budget pantry",
+      "caption": "The Carna budget pantry: oats, lentils, dried beans, tinned tomatoes, frozen veg, eggs. Under £15, a fortnight of meals.",
+      "tone": "cream"
+    },
+    {
+      "type": "accordion",
+      "title": "Three myths the price tag tells you",
+      "items": [
+        { "q": "\"Healthy food spoils before I can use it.\"", "a": "Frozen and tinned vegetables are picked at peak ripeness and keep for months — nutritionally they hold their own against fresh, and there is zero waste. Build meals around your freezer, not against it." },
+        { "q": "\"Cooking from scratch takes too long to be worth it.\"", "a": "A pot of lentil soup is fifteen minutes of work and feeds you for three days. The time cost per meal is lower than the round trip to buy takeaway." },
+        { "q": "\"Cheap food is filling food.\"", "a": "Ultra-processed snacks are engineered to be eaten quickly and leave you hungry again soon after. Fibre, water and protein — beans, oats, vegetables — are what actually keep you full, for less." }
+      ]
+    },
+    {
+      "type": "knowledge-check",
+      "title": "Knowledge check",
+      "intro": "Four quick questions to check what stuck.",
+      "questions": [
+        {
+          "id": "q1", "kind": "mcq",
+          "prompt": "Per gram of protein, beef mince costs roughly how much more than dried lentils?",
+          "options": ["About the same", "Around twice as much", "Four to six times as much", "Ten times as much"],
+          "answer": 2,
+          "explain": "The film puts beef mince at four to six times the cost of lentils for the same amount of protein."
+        },
+        {
+          "id": "q2", "kind": "multi",
+          "prompt": "Which of these actually keep you full for longer? Select all that apply.",
+          "options": ["Fibre", "Water-rich foods", "Protein", "Refined sugar"],
+          "answer": [0, 1, 2],
+          "explain": "Fibre, water and protein drive satiety. Refined sugar spikes and crashes, leaving you hungry again sooner."
+        },
+        {
+          "id": "q3", "kind": "fill",
+          "prompt": "Complete the line from the film: \"You are not buying food. You are renting ______ that returns in two hours.\"",
+          "accept": ["hunger"],
+          "answer": "hunger",
+          "explain": "The point: cheap ultra-processed snacks do not satisfy — the hunger comes straight back."
+        },
+        {
+          "id": "q4", "kind": "sort",
+          "prompt": "Order these protein sources from cheapest to most expensive, per 20g of protein.",
+          "items": ["Dried red lentils", "Tinned chickpeas", "Chicken breast", "Beef mince"],
+          "answer": ["Dried red lentils", "Tinned chickpeas", "Chicken breast", "Beef mince"],
+          "explain": "Lentils (£0.18) → chickpeas (£0.24) → chicken (£0.71) → beef mince (£1.10)."
+        }
+      ]
+    },
+    {
+      "type": "grocery",
+      "title": "Try it — build a week of meals under budget",
+      "intro": "You have £25 for a week of breakfasts, lunches and dinners for one. Add items to your trolley and watch the cost — and the nutrition — add up. Aim to stay under budget while keeping protein and fibre high.",
+      "budget": 25
+    },
+    {
+      "type": "takeaways",
+      "title": "Carry these with you",
+      "points": [
+        "Judge food by cost per nutrient, not cost per pack — the cheapest box is often the most expensive food.",
+        "Plant proteins — lentils, beans, chickpeas — are the single biggest lever on a tight budget.",
+        "Fibre, water and protein are what keep you full. Ultra-processed snacks sell you the opposite.",
+        "A stocked pantry of basics turns \"I can't afford to eat well\" into \"what shall I cook tonight?\""
+      ]
+    }
+  ]
+}

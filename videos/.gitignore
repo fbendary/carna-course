@@ -1,0 +1,11 @@
+node_modules/
+*.mp4
+*.webm
+*.gif
+*.png
+*.jpg
+.DS_Store
+dist/
+build/
+out/
+*.log

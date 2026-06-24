@@ -1,0 +1,38 @@
+{
+  "name": "carna-videos",
+  "version": "1.0.0",
+  "description": "Remotion video animations for Carna course lessons",
+  "main": "index.ts",
+  "scripts": {
+    "start": "remotion studio",
+    "render": "remotion render src/index.ts out/video.mp4",
+    "preview": "remotion preview src/index.ts",
+    "list-compositions": "remotion list-compositions src/index.ts"
+  },
+  "keywords": [
+    "remotion",
+    "video",
+    "animation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.475",
+    "@remotion/cli": "^4.0.475",
+    "@remotion/eslint-config": "^4.0.475",
+    "@remotion/google-fonts": "^4.0.475",
+    "@remotion/paths": "^4.0.475",
+    "@remotion/renderer": "^4.0.475",
+    "@remotion/shapes": "^4.0.475",
+    "lucide-react": "^1.18.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "remotion": "^4.0.475"
+  }
+}

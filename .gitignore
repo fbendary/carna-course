@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Remotion cache and build
+.remotion/
+out/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rendered videos (keep source, not output)
+lessons/*/out/
+lessons/*/*.mp4
+
+# Temp files
+.cache

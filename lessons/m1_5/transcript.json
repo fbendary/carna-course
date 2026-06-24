@@ -1,0 +1,193 @@
+﻿{
+    "lessonId":  "m1_5",
+    "title":  "Ultra-Processed Foods: How the Industry Hijacks Your Appetite",
+    "audioFile":  "lessons/m1_5/audio.mp3",
+    "durationSeconds":  181.56,
+    "segments":  [
+                     {
+                         "start":  0,
+                         "end":  3.56,
+                         "text":  "Have you ever wondered why it\u0027s so easy to eat an entire bag of chips,"
+                     },
+                     {
+                         "start":  3.56,
+                         "end":  6.64,
+                         "text":  "but almost impossible to overeat boiled potatoes?"
+                     },
+                     {
+                         "start":  6.64,
+                         "end":  8.16,
+                         "text":  "That\u0027s not an accident."
+                     },
+                     {
+                         "start":  8.16,
+                         "end":  13.4,
+                         "text":  "The food industry has spent decades learning how to make products that people eat more of."
+                     },
+                     {
+                         "start":  13.4,
+                         "end":  16.08,
+                         "text":  "Food scientists call it the bliss point."
+                     },
+                     {
+                         "start":  16.08,
+                         "end":  22.2,
+                         "text":  "The perfect combination of sugar, fat, salt, and texture that keeps you reaching for another bite."
+                     },
+                     {
+                         "start":  22.2,
+                         "end":  24.36,
+                         "text":  "But it goes beyond taste."
+                     },
+                     {
+                         "start":  24.36,
+                         "end":  29.28,
+                         "text":  "Many processed foods are stripped of fiber, making them far less filling."
+                     },
+                     {
+                         "start":  29.28,
+                         "end":  33.12,
+                         "text":  "They\u0027re made soft, so they require almost no chewing."
+                     },
+                     {
+                         "start":  33.12,
+                         "end":  37.6,
+                         "text":  "They\u0027re calorie dense, so a few handfuls contain hundreds of calories."
+                     },
+                     {
+                         "start":  37.6,
+                         "end":  44.32,
+                         "text":  "And because they\u0027re easy to eat quickly, your brain doesn\u0027t have enough time to register that you\u0027re full before you\u0027ve already overeaten."
+                     },
+                     {
+                         "start":  44.32,
+                         "end":  47.68,
+                         "text":  "Take an orange and compare it to orange juice."
+                     },
+                     {
+                         "start":  47.68,
+                         "end":  50.76,
+                         "text":  "Or a baked potato and a bag of potato chips."
+                     },
+                     {
+                         "start":  50.76,
+                         "end":  56.72,
+                         "text":  "Processing these foods strips the natural components that limit how much we eat of them, such as fiber and water."
+                     },
+                     {
+                         "start":  56.72,
+                         "end":  63.8,
+                         "text":  "And then there\u0027s the marketing. Children are a prime target because the habits they develop early often last a lifetime."
+                     },
+                     {
+                         "start":  63.8,
+                         "end":  74.24,
+                         "text":  "Bright packaging, cartoon mascots, toys and meals, and constant advertising all build positive associations long before children understand they\u0027re being marketed to."
+                     },
+                     {
+                         "start":  74.24,
+                         "end":  80.24,
+                         "text":  "This all explains why a child will have a temper tantrum over some fruit loops and not actual fruit."
+                     },
+                     {
+                         "start":  80.24,
+                         "end":  84.64,
+                         "text":  "The industry also disproportionately affects lower-income communities."
+                     },
+                     {
+                         "start":  84.64,
+                         "end":  93.56,
+                         "text":  "Processed foods are cheap to manufacture, have long shelf lives, and are aggressively promoted in neighborhoods where fresh food is often harder to find."
+                     },
+                     {
+                         "start":  93.56,
+                         "end":  98.6,
+                         "text":  "In many areas, it\u0027s easier to buy chips and soda than fresh fruit and vegetables."
+                     },
+                     {
+                         "start":  98.6,
+                         "end":  105.08,
+                         "text":  "This is called a food desert, and is part of the reason obesity rates are higher across lower incomes."
+                     },
+                     {
+                         "start":  105.08,
+                         "end":  107.76,
+                         "text":  "The influence doesn\u0027t stop at advertising."
+                     },
+                     {
+                         "start":  107.76,
+                         "end":  113.24,
+                         "text":  "Large food companies also fund scientific research, creating conflicts of interest."
+                     },
+                     {
+                         "start":  113.24,
+                         "end":  115.56,
+                         "text":  "History is full of examples."
+                     },
+                     {
+                         "start":  115.56,
+                         "end":  120.76,
+                         "text":  "Parts of the sugar industry helped shift attention towards saturated fat instead of sugar."
+                     },
+                     {
+                         "start":  120.76,
+                         "end":  130.36,
+                         "text":  "Coca-Cola, for example, funded campaigns emphasizing physical inactivity as the main cause of obesity rather than excessive calorie intake."
+                     },
+                     {
+                         "start":  130.36,
+                         "end":  136.72,
+                         "text":  "This is an example of lean washing, similar to how mega corporations engage in greenwashing."
+                     },
+                     {
+                         "start":  136.72,
+                         "end":  144,
+                         "text":  "Even parts of the meat industry have funded research highlighting benefits while downplaying potential risks."
+                     },
+                     {
+                         "start":  144,
+                         "end":  148.56,
+                         "text":  "None of this means every study is wrong or every company is acting maliciously."
+                     },
+                     {
+                         "start":  148.56,
+                         "end":  150.6,
+                         "text":  "It means their businesses."
+                     },
+                     {
+                         "start":  150.6,
+                         "end":  153.36,
+                         "text":  "Public companies exist to grow."
+                     },
+                     {
+                         "start":  153.36,
+                         "end":  157.28,
+                         "text":  "They have shareholders expecting higher sales every year."
+                     },
+                     {
+                         "start":  157.28,
+                         "end":  165.16,
+                         "text":  "Former Coca-Cola president Amit Boser once pointed out that hundreds of millions of teenagers hadn\u0027t had a Coke in the previous week."
+                     },
+                     {
+                         "start":  165.16,
+                         "end":  170.96,
+                         "text":  "He mentioned this as an opportunity for growth and that those millions should be future customers."
+                     },
+                     {
+                         "start":  170.96,
+                         "end":  172.56,
+                         "text":  "That\u0027s the problem."
+                     },
+                     {
+                         "start":  172.56,
+                         "end":  177.72,
+                         "text":  "Every day you\u0027re picking a fight with massive corporations whose goal is to have you eat their food."
+                     },
+                     {
+                         "start":  177.72,
+                         "end":  181.56,
+                         "text":  "Knowing this and fighting back is a part of the solution."
+                     }
+                 ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Why your health matters",
+  "standfirst": "We all know that health is important, but why? In this film, we explore the many ways that our health impacts our lives and the lives of those around us.",
+  "meta": { "duration": "3 min film", "updated": "Updated June 2026" },
+  "blocks": [
+    {
+      "type": "video",
+      "embed": "https://youtu.be/Sxy9nBUgvKw",
+      "title": "Your health is the whole point",
+      "length": "3:20",
+      "caption": "Carna Original",
+      "transcript": "...transcript goes here..."
+    },
+    {
+      "type": "flipcards",
+      "title": "Flip the card — what are you really paying for?",
+      "hint": "Tap a card to turn it over.",
+      "cards": [
+        { "front": "Beef mince", "frontSub": "£1.10 / 20g protein", "back": "Roughly 6× the cost of lentils for the same protein — before you have added a single vegetable.", "tone": "danger" },
+        { "front": "A multipack of crisps", "frontSub": "feels cheap", "back": "Pennies of potato and oil, sold back to you at a 900% markup, with almost no fibre to keep you full.", "tone": "gold" },
+        { "front": "A bag of dried beans", "frontSub": "looks humble", "back": "Up to 12 filling, protein-rich servings for the price of one fast-food meal.", "tone": "success" }
+      ]
+    },
+    {
+      "type": "image",
+      "slot": "img-pantry",
+      "poster": "A budget pantry",
+      "caption": "The Carna budget pantry: oats, lentils, dried beans, tinned tomatoes, frozen veg, eggs. Under £15, a fortnight of meals.",
+      "tone": "cream"
+    },
+    {
+      "type": "accordion",
+      "title": "Three myths the price tag tells you",
+      "items": [
+        { "q": "\"Healthy food spoils before I can use it.\"", "a": "Frozen and tinned vegetables are picked at peak ripeness and keep for months — nutritionally they hold their own against fresh, and there is zero waste. Build meals around your freezer, not against it." },
+        { "q": "\"Cooking from scratch takes too long to be worth it.\"", "a": "A pot of lentil soup is fifteen minutes of work and feeds you for three days. The time cost per meal is lower than the round trip to buy takeaway." },
+        { "q": "\"Cheap food is filling food.\"", "a": "Ultra-processed snacks are engineered to be eaten quickly and leave you hungry again soon after. Fibre, water and protein — beans, oats, vegetables — are what actually keep you full, for less." }
+      ]
+    },
+    {
+      "type": "knowledge-check",
+      "title": "Knowledge check",
+      "intro": "Answer these four quick questions to check what stuck.",
+      "questions": [
+        {
+          "id": "q1", "kind": "mcq",
+          "prompt": "A single-answer multiple choice question?",
+          "options": ["Wrong", "Also wrong", "Correct one", "Nope"],
+          "answer": 2,
+          "explain": "Shown after answering. `answer` is the 0-based index of the correct option."
+        },
+        {
+          "id": "q2", "kind": "multi",
+          "prompt": "A select-all-that-apply question?",
+          "options": ["Right", "Right", "Wrong", "Right"],
+          "answer": [0, 1, 3],
+          "explain": "`answer` is the list of correct 0-based indexes."
+        },
+        {
+          "id": "q3", "kind": "fill",
+          "prompt": "A fill-in-the-blank. Type the missing ______ word.",
+          "accept": ["missing", "Missing"],
+          "answer": "missing",
+          "explain": "`accept` lists all answers counted as correct (case-insensitive)."
+        },
+        {
+          "id": "q4", "kind": "sort",
+          "prompt": "Put these in the correct order.",
+          "items": ["First", "Second", "Third"],
+          "answer": ["First", "Second", "Third"],
+          "explain": "`items` is the shuffled pool; `answer` is the correct order."
+        }
+      ]
+    }
+  ]
+}

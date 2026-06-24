@@ -1,0 +1,22 @@
+/* ============================================================
+   CARNA · FONTS
+   Brand display face is Canela (Commercial Type) — a paid font.
+   SUBSTITUTION: Spectral (Google Fonts) is used as the brand
+   display serif. Replace with licensed Canela webfonts for
+   production by overriding --font-display.
+   Body/UI uses a neutral grotesque stack led by Helvetica Neue,
+   matching the pitch deck's Helvetica usage.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
+:root {
+  /* Display / brand serif (Canela → Spectral) */
+  --font-display: 'Spectral', 'Canela', Georgia, 'Times New Roman', serif;
+
+  /* Body & UI sans (authentic to deck: Helvetica) */
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, 'Segoe UI', system-ui, sans-serif;
+
+  /* Mono — for nutrition figures, codes, micro-labels (system stack) */
+  --font-mono: ui-monospace, 'SF Mono', 'Menlo', 'Consolas', monospace;
+}
